@@ -8,5 +8,3 @@ BIG BRAIN (optional): replace cgformerw.py with the one in big_brain/.
 It is wider (213k parameters vs 147k), about 1.5x slower and needs ~65 KB more
 memory. Same accuracy in testing, slightly different wording. If you get a
 MemoryError or it's too slow, go back to the standard cgformerw.py.
-
-source/ is the training code; it stays on your computer.
